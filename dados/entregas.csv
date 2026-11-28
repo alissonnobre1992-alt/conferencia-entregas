@@ -1,0 +1,11 @@
+pedido_id,produto,qtd_entregue
+1001,Refrigerante 2L,24
+1001,Água 500ml,48
+1002,Refrigerante 2L,10
+1002,Suco 1L,18
+1003,Cerveja Lata,60
+1003,Água 500ml,30
+1004,Suco 1L,30
+1005,Cerveja Lata,120
+1005,Água 500ml,96
+1005,Suco 1L,12

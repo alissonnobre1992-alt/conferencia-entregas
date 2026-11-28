@@ -1,0 +1,12 @@
+pedido_id,cliente,produto,qtd_pedida
+1001,Mercado Central,Refrigerante 2L,24
+1001,Mercado Central,Água 500ml,48
+1002,Padaria Pão Quente,Refrigerante 2L,12
+1002,Padaria Pão Quente,Suco 1L,18
+1003,Bar do Zé,Cerveja Lata,60
+1003,Bar do Zé,Água 500ml,24
+1004,Restaurante Sabor,Suco 1L,30
+1004,Restaurante Sabor,Refrigerante 2L,36
+1005,Mercado Bom Preço,Cerveja Lata,120
+1005,Mercado Bom Preço,Água 500ml,96
+1006,Lanchonete Boa Hora,Refrigerante 2L,18
